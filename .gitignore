@@ -1,0 +1,7 @@
+target/
+config.json
+.env
+logininfo.env
+*.env
+*.ics
+*.exe
